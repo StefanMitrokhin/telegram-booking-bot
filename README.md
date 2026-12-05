@@ -1,7 +1,7 @@
 # Telegram-бот записи клиентов
 
-[![CI](https://github.com/Stephanchik/telegram-booking-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Stephanchik/telegram-booking-bot/actions/workflows/ci.yml)
-[![Docker](https://github.com/Stephanchik/telegram-booking-bot/actions/workflows/docker.yml/badge.svg)](https://github.com/Stephanchik/telegram-booking-bot/actions/workflows/docker.yml)
+[![CI](https://github.com/StefanMitrokhin/telegram-booking-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/StefanMitrokhin/telegram-booking-bot/actions/workflows/ci.yml)
+[![Docker](https://github.com/StefanMitrokhin/telegram-booking-bot/actions/workflows/docker.yml/badge.svg)](https://github.com/StefanMitrokhin/telegram-booking-bot/actions/workflows/docker.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![aiogram](https://img.shields.io/badge/aiogram-3.x-blue)](https://docs.aiogram.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -166,4 +166,4 @@ flowchart TD
 
 MIT. См. [LICENSE](LICENSE).
 
-Автор: [Stephanchik](https://github.com/Stephanchik).
+Автор: [Stefan Mitrokhin](https://github.com/StefanMitrokhin).
